@@ -1,0 +1,51 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+.container{
+    width: 700px;
+    height: 120px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 50vh;
+    flex-wrap: wrap;
+    flex-direction: row-reverse;
+    gap: 10px;
+}
+button{
+    width: 150px;
+    height: 40px;
+    background-color: rgb(65, 65, 202);
+    border-style: none;
+    transition: transform 0.5s ease
+}
+button:hover{
+    color: white;
+}
+.red_button{
+    background-color: red;
+}
+.radius{
+    border-radius: 10px;
+}
+.round{
+    border-radius: 50%;
+}
+.text_red{
+color: red;
+}
+.strange{
+    margin: 30px;
+  text-align: right;
+  text-transform: lowercase;
+  
+}
+.Among_Us{
+    background-color: red;
+}
+.Among_Uss{
+    background-color: greenyellow;
+}
